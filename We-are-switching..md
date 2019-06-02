@@ -1,0 +1,2 @@
+The Games4U website will no longer be hosted by GitHub. All files for the games, and the issues page will be held here at GitHub. Also, installations of Games4U on your machine will still be here.
+The domain, [https://se-gaming.tk](https://se-gaming.tk) will stay the same. [https://blog.se-gaming.tk](https://blog.se-gaming.tk) and [https://discord.se-gaming.tk](https://discord.se-gaming.tk) will not be affected. Also, go to [https://blog.se-gaming.tk](https://blog.se-gaming.tk), to learn about the latest news about Games4U. 
